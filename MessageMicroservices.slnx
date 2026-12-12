@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="InvoiceMicroservice/InvoiceMicroservice.csproj" />
+  <Project Path="MessageContracts/MessageContracts.csproj" />
+  <Project Path="PaymentMicroservice/PaymentMicroservice.csproj" />
+</Solution>
