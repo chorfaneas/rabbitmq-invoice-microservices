@@ -16,6 +16,9 @@ Apress, *Pro Microservices in .NET 6*, Chapter 5.
 
 `docs/MessageMicroservices_Presentation.pptx` is the project presentation (in Greek).
 
+Scope: this repository holds Topic 1 of the assignment (the invoice microservice). The other
+topics of the assignment (consumer-driven contract testing and the elective topic) are not part of it.
+
 ## Technologies
 C#, .NET 10, RabbitMQ.Client 7.
 
